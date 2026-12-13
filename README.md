@@ -18,3 +18,4 @@ Qué NO prueba: si GitHub exige aprobación para ejecutar workflows de PRs de fo
 externos. Eso requiere un fork desde otra cuenta, y no está hecho aquí.
 
 Cambio desde el fork de la cuenta de prueba.
+Segundo cambio de prueba desde el fork.
