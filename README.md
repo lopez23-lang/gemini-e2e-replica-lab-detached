@@ -16,3 +16,5 @@ de él y hace checkout de ese repo y SHA antes de un paso que recibe el secreto.
 
 Qué NO prueba: si GitHub exige aprobación para ejecutar workflows de PRs de forks
 externos. Eso requiere un fork desde otra cuenta, y no está hecho aquí.
+
+Cambio desde el fork de la cuenta de prueba.
